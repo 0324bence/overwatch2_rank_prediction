@@ -8,7 +8,7 @@
 
 Elárulják egy hős átlagos harci statisztikái, hogy a játékosok melyik rangsorolt szinten játszanak?
 
-Ez a projekt egy **7 osztályos osztályozási feladatot** old meg: az Overwatch 2 hőseinek játékbeli mutatói és szerepköre alapján jelzi előre a **`Skill Tier` (rangszint)** kategóriát (`Bronze`–`Grandmaster`) 4 Competitive szezon adatain (`1440` nyers sor, ebből `1008` tisztított Competitive rekord). Időrendi tanító/teszt felosztással (`Season 1–3` tanítás, `Season 4` tesztelés) és a hősök saját átlagától mért eltérésekkel bővített, hangolt **`DecisionTreeClassifier`** modellel **48,65%-os Accuracy**, **0,4807-es Macro F1** és **84,17%-os ±1 rangon belüli pontosság** érhető el — ez több mint 3,4-szerese a baseline (`14,29%`) pontosságának.
+Ez a projekt egy **egyetemi Mesterséges intelligencia (gépi tanulás) kurzus** keretében készült, és egy **7 osztályos osztályozási feladatot** old meg: az Overwatch 2 hőseinek játékbeli mutatói és szerepköre alapján jelzi előre a **`Skill Tier` (rangszint)** kategóriát (`Bronze`–`Grandmaster`) 4 Competitive szezon adatain (`1440` nyers sor, ebből `1008` tisztított Competitive rekord). Időrendi tanító/teszt felosztással (`Season 1–3` tanítás, `Season 4` tesztelés) és a hősök saját átlagától mért eltérésekkel bővített, hangolt **`DecisionTreeClassifier`** modellel **48,65%-os Accuracy**, **0,4807-es Macro F1** és **84,17%-os ±1 rangon belüli pontosság** érhető el — ez több mint 3,4-szerese a baseline (`14,29%`) pontosságának.
 
 ## Vizsgált kulcskérdések
 

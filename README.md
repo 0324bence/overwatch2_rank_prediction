@@ -8,7 +8,7 @@
 
 Can a hero's average combat statistics reveal which competitive rank players are competing in?
 
-This project tackles a **7-class classification problem** predicting Overwatch 2 **`Skill Tier`** (`Bronze` through `Grandmaster`) from per-hero combat metrics and roles across 4 Competitive seasons (`1,440` raw rows, `1,008` cleaned Competitive records). Using a chronological train/test split (`Season 1–3` for training, `Season 4` for testing) and a tuned **`DecisionTreeClassifier`** enhanced with hero-relative deviation features, the model reaches **48.65% Accuracy** (**0.4807 Macro F1**) and **84.17% Within-1-Tier accuracy**—more than 3.4× the accuracy of the most-frequent baseline (`14.29%`).
+This project was created as part of a **university Artificial Intelligence (Machine Learning) course** and tackles a **7-class classification problem** predicting Overwatch 2 **`Skill Tier`** (`Bronze` through `Grandmaster`) from per-hero combat metrics and roles across 4 Competitive seasons (`1,440` raw rows, `1,008` cleaned Competitive records). Using a chronological train/test split (`Season 1–3` for training, `Season 4` for testing) and a tuned **`DecisionTreeClassifier`** enhanced with hero-relative deviation features, the model reaches **48.65% Accuracy** (**0.4807 Macro F1**) and **84.17% Within-1-Tier accuracy**—more than 3.4× the accuracy of the most-frequent baseline (`14.29%`).
 
 ## Key Questions Explored
 
